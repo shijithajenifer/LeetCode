@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/shijithajenifer/LeetCode/tree/master/2235-add-two-integers) |
 | [2443-sum-of-number-and-its-reverse](https://github.com/shijithajenifer/LeetCode/tree/master/2443-sum-of-number-and-its-reverse) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/shijithajenifer/LeetCode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2769-find-the-maximum-achievable-number](https://github.com/shijithajenifer/LeetCode/tree/master/2769-find-the-maximum-achievable-number) |
 ## Recursion
 |  |
 | ------- |
